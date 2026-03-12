@@ -1,0 +1,161 @@
+/* 1. Configuración General */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+    background-color: #121212; /* Color carbón/asfalto */
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+/* 2. Encabezado y Navegación */
+#main-hader {
+    background-color: #000000;
+    padding: 20px 0;
+    border-bottom: 4px solid #ff4500; /* Naranja vibrante */
+    text-align: center;
+}
+
+#main-hader h1 {
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 2.5rem;
+    color: #ff4500;
+}
+
+#navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+#navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#navbar a:hover {
+    color: #ff4500;
+}
+
+/* 3. Secciones de Texto (Misión/Visión) */
+#mission-vision {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.box {
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 10px;
+    border-left: 5px solid #ff4500;
+}
+
+.box h3 {
+    margin-bottom: 10px;
+    color: #ff4500;
+}
+
+/* 4. Grilla de Productos */
+#gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    margin-top: 20px;
+}
+
+article {
+    background: #ffffff;
+    color: #333;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+article:hover {
+    transform: translateY(-10px);
+}
+
+article img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.brand {
+    font-size: 0.8rem;
+    color: #777;
+    display: block;
+    margin: 10px 0;
+}
+
+.price {
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: #d32f2f;
+    margin: 10px 0;
+}
+
+.btn-cart, .btn-crt {
+    background: #ff4500;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* 5. Formulario de Contacto */
+#contact {
+    background: #1e1e1e;
+    border-radius: 10px;
+    padding: 40px;
+    margin-top: 40px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px 0;
+    border-radius: 5px;
+    border: 1px solid #444;
+    background: #333;
+    color: white;
+}
+
+.btn-sudmit {
+    background: #ff4500;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    width: 100%;
+}
+
+/* 6. Footer */
+#main-footer {
+    text-align: center;
+    padding: 30px;
+    background: #000;
+    margin-top: 50px;
+    font-size: 0.9rem;
+}
